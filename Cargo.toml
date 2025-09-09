@@ -34,6 +34,8 @@ base64 = "^0.13"
 chrono = "^0.4"
 log = "^0.4"
 async-trait = "^0.1"
+axum = "0.8.4"
+axum-streams = { version = "0.23", features = ["text"] }
 
 [dev-dependencies]
 argparse = "^0.2"
